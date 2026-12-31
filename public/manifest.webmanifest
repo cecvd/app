@@ -1,0 +1,8 @@
+{
+  "name": "Edge Video Viewer",
+  "short_name": "Edge Video",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#f4f2ec",
+  "theme_color": "#1c1e21"
+}
